@@ -1,0 +1,223 @@
+.upload-page {
+  min-height: 100vh;
+  position: relative;
+  background: var(--bg-page);
+}
+
+.upload-page__bg {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.upload-sheet {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  min-height: 88vh;
+  padding: 16rpx var(--spacing-page-x) calc(40rpx + env(safe-area-inset-bottom));
+  box-sizing: border-box;
+  background: #fff;
+  border-radius: 48rpx 48rpx 0 0;
+  box-shadow: 0 -16rpx 48rpx rgba(0, 0, 0, 0.1);
+  transform: translateY(105%);
+  transition: transform 0.4s cubic-bezier(0.32, 0.94, 0.48, 1.02);
+
+  &--open {
+    transform: translateY(0);
+  }
+}
+
+.upload-sheet__handle {
+  width: 64rpx;
+  height: 8rpx;
+  margin: 0 auto 20rpx;
+  border-radius: 100rpx;
+  background: #e5e5ea;
+}
+
+.upload-sheet__title {
+  display: block;
+  font-size: 40rpx;
+  font-weight: 700;
+  color: #1c1c1e;
+  margin-bottom: 8rpx;
+}
+
+.upload-sheet__sub {
+  display: block;
+  font-size: 26rpx;
+  color: #8e8e93;
+  margin-bottom: 32rpx;
+}
+
+.pressable {
+  transition: transform 0.22s cubic-bezier(0.34, 1.4, 0.64, 1);
+}
+
+.pressable--active {
+  transform: scale(0.96) !important;
+}
+
+.upload-camera {
+  margin-bottom: 28rpx;
+}
+
+.upload-camera__placeholder {
+  height: 360rpx;
+  border-radius: 36rpx;
+  background: linear-gradient(145deg, #e8fbed 0%, #fff8ee 55%, #f2f2f6 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32rpx;
+  box-shadow: inset 0 0 0 2rpx rgba(52, 199, 89, 0.08);
+}
+
+.upload-camera__art {
+  position: relative;
+  width: 160rpx;
+  height: 120rpx;
+  margin-bottom: 28rpx;
+}
+
+.upload-camera__lens {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 120rpx;
+  height: 96rpx;
+  margin: -48rpx 0 0 -60rpx;
+  border-radius: 28rpx;
+  background: linear-gradient(135deg, #5fe07a 0%, #34c759 45%, #ff9f0a 100%);
+  box-shadow: 0 16rpx 40rpx rgba(52, 199, 89, 0.28);
+
+  &::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 48rpx;
+    height: 48rpx;
+    margin: -24rpx 0 0 -24rpx;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.35);
+    border: 4rpx solid rgba(255, 255, 255, 0.5);
+  }
+}
+
+.upload-camera__flash {
+  position: absolute;
+  right: 8rpx;
+  top: 0;
+  width: 28rpx;
+  height: 28rpx;
+  border-radius: 8rpx;
+  background: linear-gradient(135deg, #ffe566, #ff9f0a);
+}
+
+.upload-camera__tip {
+  font-size: 28rpx;
+  color: #3a3a3c;
+  text-align: center;
+  line-height: 1.55;
+  padding: 0 16rpx;
+}
+
+.upload-camera__preview {
+  position: relative;
+  height: 360rpx;
+  border-radius: 36rpx;
+  overflow: hidden;
+}
+
+.upload-camera__img {
+  width: 100%;
+  height: 100%;
+}
+
+.upload-camera__clear {
+  position: absolute;
+  top: 20rpx;
+  right: 20rpx;
+  width: 56rpx;
+  height: 56rpx;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.92);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.12);
+}
+
+.upload-camera__clear-icon {
+  font-size: 40rpx;
+  color: #8e8e93;
+  line-height: 1;
+}
+
+.upload-note-row {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  margin-bottom: 28rpx;
+}
+
+.upload-note {
+  flex: 1;
+  min-height: 96rpx;
+  padding: 24rpx 28rpx;
+  border-radius: 36rpx;
+  background: #f2f2f6;
+  font-size: 28rpx;
+  color: #1c1c1e;
+  box-sizing: border-box;
+}
+
+.upload-note__ph {
+  color: #aeaeb2;
+}
+
+.upload-mic {
+  width: 88rpx;
+  height: 88rpx;
+  border-radius: 50%;
+  background: #f2f2f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  &--on {
+    background: rgba(52, 199, 89, 0.15);
+    box-shadow: 0 0 0 4rpx rgba(52, 199, 89, 0.2);
+  }
+}
+
+.upload-mic__icon {
+  font-size: 40rpx;
+}
+
+.upload-submit {
+  height: 96rpx;
+  border-radius: 100rpx;
+  background: linear-gradient(135deg, #3fd160 0%, #34c759 50%, #2db84e 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 12rpx 36rpx rgba(52, 199, 89, 0.35);
+
+  &--loading {
+    opacity: 0.85;
+  }
+}
+
+.upload-submit__text {
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #fff;
+}

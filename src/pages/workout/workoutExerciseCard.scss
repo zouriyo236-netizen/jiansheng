@@ -1,0 +1,50 @@
+$wk-text: #1a1c24;
+$wk-muted: rgba(26, 28, 36, 0.45);
+
+.wk-exercise-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 12PX;
+  border-radius: 16PX;
+  background: #ffffff;
+  box-shadow: 0 2PX 10PX rgba(0, 0, 0, 0.04);
+}
+
+.wk-exercise-card__thumb {
+  width: 72PX;
+  height: 72PX;
+  flex-shrink: 0;
+  border-radius: 12PX;
+  background: #f7f2f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 12PX;
+}
+
+.wk-exercise-card__icon {
+  transform: scale(1.1);
+}
+
+.wk-exercise-card__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.wk-exercise-card__name {
+  display: block;
+  font-size: 16PX;
+  font-weight: 800;
+  color: $wk-text;
+  margin-bottom: 6PX;
+  line-height: 1.3;
+}
+
+.wk-exercise-card__meta {
+  display: block;
+  font-size: 13PX;
+  color: $wk-muted;
+  font-weight: 600;
+  line-height: 1.35;
+}

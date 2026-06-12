@@ -1,0 +1,290 @@
+$wk-pink: #ff75b3;
+$wk-pink-deep: #e8327a;
+$wk-pink-mid: #ff3d85;
+$wk-pink-banner: #ffd0e6;
+$wk-text: #1a1c24;
+$wk-muted: rgba(26, 28, 36, 0.45);
+$wk-section-gap: 16PX;
+$wk-card-gap: 10PX;
+
+.wk-page {
+  min-height: 100vh;
+  background: transparent;
+  position: relative;
+
+  &--library {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+}
+
+.wk-page__scroll {
+  height: 100vh;
+  position: relative;
+  z-index: 1;
+}
+
+.wk-page__inner {
+  padding: calc(32PX + env(safe-area-inset-top)) 16PX var(--tab-bar-reserve, calc(50PX + env(safe-area-inset-bottom)));
+}
+
+.wk-stack {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Banner ── */
+.wk-banner {
+  position: relative;
+  border-radius: 20PX;
+  padding: 20PX 16PX;
+  margin-bottom: 24PX;
+  overflow: hidden;
+  background: linear-gradient(135deg, #fff0f7 0%, $wk-pink-banner 52%, #ffc4df 100%);
+  min-height: 128PX;
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  box-shadow: 0 8PX 22PX rgba(255, 117, 179, 0.12);
+}
+
+.wk-banner__content {
+  flex: 1;
+  z-index: 2;
+  padding-right: 12PX;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.wk-banner__title {
+  display: block;
+  font-size: 22PX;
+  font-weight: 900;
+  color: #d43d7a;
+  line-height: 1.3;
+  margin-bottom: 6PX;
+}
+
+.wk-banner__sub {
+  display: block;
+  font-size: 13PX;
+  font-weight: 600;
+  color: rgba(90, 48, 72, 0.62);
+  line-height: 1.45;
+  margin-bottom: 14PX;
+}
+
+.wk-banner__arrow {
+  align-self: flex-start;
+  width: 36PX;
+  height: 36PX;
+  border-radius: 50%;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4PX 14PX rgba(0, 0, 0, 0.1);
+}
+
+.wk-banner__arrow-icon {
+  font-size: 24PX;
+  line-height: 1;
+  color: $wk-pink;
+  font-weight: 700;
+  margin-left: 2PX;
+}
+
+.wk-banner__flowers {
+  position: relative;
+  width: 108PX;
+  flex-shrink: 0;
+  z-index: 1;
+}
+
+.wk-flower {
+  position: absolute;
+
+  &--a {
+    top: 8PX;
+    right: 8PX;
+    width: 44PX;
+    height: 44PX;
+  }
+
+  &--b {
+    top: 44PX;
+    right: 44PX;
+    width: 36PX;
+    height: 36PX;
+    transform: rotate(-12deg);
+  }
+
+  &--c {
+    bottom: 6PX;
+    right: 2PX;
+    width: 40PX;
+    height: 40PX;
+    transform: rotate(8deg);
+  }
+}
+
+.wk-flower__center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 12PX;
+  height: 12PX;
+  margin: -6PX 0 0 -6PX;
+  border-radius: 50%;
+  background: #ffe566;
+  z-index: 2;
+
+  &--yellow {
+    background: #ffd84d;
+  }
+
+  &--peach {
+    background: #ffb347;
+  }
+}
+
+.wk-flower__petal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 14PX;
+  height: 18PX;
+  margin: -16PX 0 0 -7PX;
+  border-radius: 50% 50% 42% 42%;
+  background: #ffffff;
+  transform-origin: 50% 100%;
+  opacity: 0.95;
+
+  &--pink {
+    background: #ffc8e8;
+  }
+
+  &--coral {
+    background: #ffb8d0;
+  }
+
+  &--0 {
+    transform: rotate(0deg);
+  }
+
+  &--1 {
+    transform: rotate(72deg);
+  }
+
+  &--2 {
+    transform: rotate(144deg);
+  }
+
+  &--3 {
+    transform: rotate(216deg);
+  }
+
+  &--4 {
+    transform: rotate(288deg);
+  }
+}
+
+.wk-leaf {
+  position: absolute;
+  border-radius: 50% 0 50% 0;
+  background: rgba(255, 255, 255, 0.35);
+
+  &--1 {
+    width: 18PX;
+    height: 10PX;
+    bottom: 28PX;
+    right: 24PX;
+    transform: rotate(-28deg);
+  }
+
+  &--2 {
+    width: 14PX;
+    height: 8PX;
+    top: 20PX;
+    right: 56PX;
+    transform: rotate(18deg);
+  }
+}
+
+/* ── 搜索栏 ── */
+.wk-search {
+  display: flex;
+  align-items: center;
+  gap: 8PX;
+  height: 44PX;
+  padding: 0 16PX;
+  margin-bottom: 24PX;
+  border-radius: 22PX;
+  background: #ffffff;
+  box-shadow: 0 2PX 10PX rgba(0, 0, 0, 0.04);
+}
+
+.wk-search__icon {
+  flex-shrink: 0;
+  font-size: 18PX;
+  line-height: 1;
+  color: #b0b0b8;
+  font-weight: 700;
+}
+
+.wk-search__input {
+  flex: 1;
+  min-width: 0;
+  height: 44PX;
+  font-size: 14PX;
+  color: $wk-text;
+}
+
+.wk-search__placeholder {
+  color: #b8b8c0;
+  font-size: 14PX;
+}
+
+/* ── 运动分区列表 ── */
+.wk-exercise-sections {
+  display: flex;
+  flex-direction: column;
+  gap: $wk-section-gap;
+}
+
+.wk-exercise-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8PX;
+}
+
+.wk-exercise-section__title {
+  display: block;
+  font-size: 15PX;
+  font-weight: 900;
+  color: $wk-text;
+  line-height: 1.3;
+  padding: 0 2PX;
+}
+
+.wk-exercise-list {
+  display: flex;
+  flex-direction: column;
+  gap: $wk-card-gap;
+}
+
+.wk-page--library {
+  height: 100vh;
+  overflow: hidden;
+}
+
+.pressable {
+  transition: transform 0.22s cubic-bezier(0.34, 1.4, 0.64, 1);
+}
+
+.pressable--active {
+  transform: scale(0.98) !important;
+}

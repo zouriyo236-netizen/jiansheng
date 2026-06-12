@@ -1,0 +1,1 @@
+export { WaterDrinkIcon } from './WaterDrinkIcon'

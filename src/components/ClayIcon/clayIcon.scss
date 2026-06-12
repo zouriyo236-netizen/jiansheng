@@ -1,0 +1,117 @@
+.clay-icon {
+  position: relative;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow:
+    0 6PX 14PX rgba(255, 74, 139, 0.28),
+    inset 0 -4PX 8PX rgba(255, 74, 139, 0.15),
+    inset 0 4PX 10PX rgba(255, 255, 255, 0.55);
+  overflow: hidden;
+
+  &__highlight {
+    position: absolute;
+    top: 4PX;
+    left: 8PX;
+    width: 40%;
+    height: 28%;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.45);
+    filter: blur(2PX);
+    pointer-events: none;
+  }
+
+  &__shadow {
+    position: absolute;
+    bottom: 2PX;
+    left: 15%;
+    width: 70%;
+    height: 12%;
+    border-radius: 50%;
+    background: rgba(255, 74, 139, 0.2);
+    filter: blur(3PX);
+    pointer-events: none;
+  }
+
+  &__glyph {
+    position: relative;
+    z-index: 1;
+    color: #fff;
+    font-weight: 700;
+    text-shadow: 0 1PX 2PX rgba(255, 74, 139, 0.4);
+
+    &--back {
+      font-size: 22PX;
+      font-weight: 300;
+      margin-top: -2PX;
+      margin-right: 2PX;
+    }
+
+    &--gear {
+      font-size: 18PX;
+    }
+  }
+
+  &__shape {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__shape--dot {
+    width: 10PX;
+    height: 10PX;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: inset 0 -1PX 2PX rgba(255, 74, 139, 0.2);
+  }
+
+  &__run-body {
+    width: 12PX;
+    height: 14PX;
+    background: #fff;
+    border-radius: 6PX 6PX 3PX 3PX;
+    box-shadow: inset 0 -2PX 3PX rgba(255, 74, 139, 0.15);
+  }
+
+  &__train-bar {
+    width: 14PX;
+    height: 4PX;
+    background: #fff;
+    border-radius: 2PX;
+    box-shadow: inset 0 -1PX 2PX rgba(255, 149, 0, 0.2);
+
+    &--r {
+      position: absolute;
+      transform: rotate(90deg);
+    }
+  }
+
+  &__flame {
+    width: 10PX;
+    height: 14PX;
+    background: #fff;
+    border-radius: 50% 50% 40% 40%;
+    box-shadow: inset 0 -2PX 3PX rgba(255, 74, 139, 0.2);
+  }
+
+  &__drop {
+    background: #fff;
+    border-bottom-left-radius: 5PX;
+    border-bottom-right-radius: 5PX;
+    box-shadow: inset 0 -2PX 3PX rgba(255, 117, 179, 0.15);
+    position: relative;
+    z-index: 1;
+  }
+
+  &__core {
+    background: #fff;
+    box-shadow: inset 0 -1PX 2PX rgba(255, 117, 179, 0.15);
+    position: relative;
+    z-index: 1;
+  }
+}

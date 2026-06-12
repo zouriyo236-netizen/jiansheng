@@ -1,0 +1,252 @@
+$wk-pink: #ff75b3;
+$wk-pink-soft: #ffecf2;
+$wk-sheet-bg: #f5f6fa;
+
+.wk-log {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 100002;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  pointer-events: none;
+
+  &--open {
+    pointer-events: auto;
+  }
+}
+
+.wk-log__mask {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  opacity: 0;
+  transition: opacity 0.28s ease;
+}
+
+.wk-log--open .wk-log__mask {
+  opacity: 1;
+}
+
+.wk-log__panel {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  min-height: 62vh;
+  max-height: 94vh;
+  box-sizing: border-box;
+  background: $wk-sheet-bg;
+  border-top-left-radius: 32PX;
+  border-top-right-radius: 32PX;
+  padding: 10PX 16PX calc(env(safe-area-inset-bottom) + 32PX);
+  min-height: 65vh;
+  transform: translateY(100%);
+  transition: transform 0.34s cubic-bezier(0.32, 0.72, 0, 1);
+  display: flex;
+  flex-direction: column;
+}
+
+.wk-log__panel--open {
+  transform: translateY(0);
+}
+
+.wk-log__handle {
+  width: 40PX;
+  height: 4PX;
+  border-radius: 2PX;
+  background: rgba(0, 0, 0, 0.1);
+  margin: 0 auto 14PX;
+  flex-shrink: 0;
+}
+
+.wk-log__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16PX;
+  flex-shrink: 0;
+}
+
+.wk-log__close {
+  width: 32PX;
+  height: 32PX;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wk-log__close-icon {
+  font-size: 26PX;
+  font-weight: 300;
+  color: #1a1c24;
+  line-height: 1;
+}
+
+.wk-log__datetime {
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 6PX;
+  padding: 8PX 16PX;
+  background: #fff;
+  border-radius: 100PX;
+  margin: 0 12PX;
+  box-shadow: 0 2PX 8PX rgba(0, 0, 0, 0.04);
+}
+
+.wk-log__datetime-icon {
+  font-size: 14PX;
+  line-height: 1;
+}
+
+.wk-log__datetime-text {
+  font-size: 15PX;
+  font-weight: 700;
+  color: #1a1c24;
+}
+
+.wk-log__datetime-caret {
+  font-size: 10PX;
+  color: rgba(26, 28, 36, 0.35);
+}
+
+.wk-log__header-spacer {
+  width: 32PX;
+}
+
+.wk-log__card {
+  background: #fff;
+  border-radius: 20PX;
+  padding: 16PX;
+  margin-bottom: 20PX;
+  box-shadow: 0 4PX 16PX rgba(0, 0, 0, 0.04);
+  flex-shrink: 0;
+}
+
+.wk-log__card-top {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14PX;
+}
+
+.wk-log__card-name {
+  font-size: 18PX;
+  font-weight: 900;
+  color: #1a1c24;
+  flex: 1;
+  min-width: 0;
+}
+
+.wk-log__fav-icon {
+  font-size: 22PX;
+  line-height: 1;
+  opacity: 0.35;
+
+  &--on {
+    opacity: 1;
+  }
+}
+
+.wk-log__card-meta {
+  display: flex;
+  flex-direction: row;
+  gap: 12PX;
+}
+
+.wk-log__meta-col {
+  flex: 1;
+  background: #f8f8fa;
+  border-radius: 12PX;
+  padding: 10PX 12PX;
+}
+
+.wk-log__meta-label {
+  display: block;
+  font-size: 12PX;
+  color: rgba(26, 28, 36, 0.45);
+  font-weight: 600;
+  margin-bottom: 4PX;
+}
+
+.wk-log__meta-value {
+  display: block;
+  font-size: 15PX;
+  font-weight: 800;
+  color: #1a1c24;
+}
+
+.wk-log__input-zone {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 120PX;
+  padding: 16PX 0;
+}
+
+.wk-log__amount-wrap {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: 8PX;
+  padding: 20PX 32PX;
+  margin-bottom: 8PX;
+  background: $wk-pink-soft;
+  border-radius: 24PX;
+  white-space: nowrap;
+}
+
+.wk-log__amount-input {
+  flex-shrink: 0;
+  min-width: 48PX;
+  max-width: 140PX;
+  font-size: 64PX;
+  font-weight: 900;
+  color: $wk-pink;
+  text-align: center;
+  height: 72PX;
+  line-height: 1;
+  margin-right: 4PX;
+}
+
+.wk-log__amount-unit {
+  flex-shrink: 0;
+  font-size: 18PX;
+  font-weight: 800;
+  color: $wk-pink;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.wk-log__keyboard-spacer {
+  flex-shrink: 0;
+  min-height: 24PX;
+}
+
+.wk-log__submit {
+  flex-shrink: 0;
+  width: 100%;
+  height: 54PX;
+  border-radius: 100PX;
+  background: $wk-pink;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10PX 28PX rgba(255, 117, 179, 0.32);
+  margin-bottom: 8PX;
+}
+
+.wk-log__submit-text {
+  font-size: 17PX;
+  font-weight: 800;
+  color: #fff;
+}

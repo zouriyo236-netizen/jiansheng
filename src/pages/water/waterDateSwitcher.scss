@@ -1,0 +1,60 @@
+$wc-pink: #ff75b3;
+
+.water-date-switcher {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 28PX;
+
+  &__arrow {
+    width: 44PX;
+    height: 44PX;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 24PX;
+
+    &--disabled {
+      opacity: 0.35;
+    }
+  }
+
+  &__arrow-icon {
+    font-size: 24PX;
+    font-weight: 700;
+    color: #1a1c24;
+    line-height: 1;
+
+    &--disabled {
+      color: #ccc;
+      font-weight: 700;
+    }
+  }
+
+  &__center {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8PX;
+    padding: 6PX 12PX;
+    border-radius: 16PX;
+    background: rgba(255, 255, 255, 0.85);
+
+    &--disabled {
+      opacity: 0.4;
+    }
+  }
+
+  &__label {
+    font-size: 18PX;
+    font-weight: 900;
+    color: #1a1c24;
+  }
+
+  &__caret {
+    font-size: 10PX;
+    color: #999;
+    margin-top: 2PX;
+  }
+}

@@ -1,0 +1,47 @@
+.hr-rings-chart {
+  width: 220PX;
+  height: 220PX;
+  position: relative;
+  margin: 0 auto;
+  flex-shrink: 0;
+  overflow: visible;
+
+  &--mini {
+    width: 32PX;
+    height: 32PX;
+    margin: 0;
+  }
+}
+
+.hr-ring-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 220PX;
+  height: 220PX;
+  pointer-events: none;
+  overflow: visible;
+
+  &__svg {
+    display: block;
+    width: 220PX;
+    height: 220PX;
+  }
+
+  &__icon {
+    position: absolute;
+    width: 20PX;
+    height: 20PX;
+    border-radius: 10PX;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    box-shadow: 0 2PX 6PX rgba(0, 0, 0, 0.12);
+  }
+
+  &__icon-text {
+    font-size: 10PX;
+    line-height: 1;
+  }
+}

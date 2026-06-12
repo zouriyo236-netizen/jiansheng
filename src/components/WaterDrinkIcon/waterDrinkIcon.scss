@@ -1,0 +1,69 @@
+.wdi {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.wdi__drop {
+  background: #fff;
+  border-bottom-left-radius: 4PX;
+  border-bottom-right-radius: 4PX;
+}
+
+.wdi__cup {
+  background: #fff;
+  border-radius: 2PX 2PX 4PX 4PX;
+}
+
+.wdi__leaf {
+  background: #fff;
+  border-radius: 50% 0 50% 0;
+}
+
+.wdi__bubble {
+  background: #fff;
+  border-radius: 3PX 3PX 6PX 6PX;
+}
+
+.wdi__core {
+  background: #fff;
+  border-radius: 3PX;
+}
+
+.wdi--milk {
+  border: 1PX solid rgba(47, 128, 237, 0.2);
+}
+
+.wdi__bottle {
+  position: relative;
+  background: rgba(47, 128, 237, 0.15);
+  border-radius: 2PX 2PX 4PX 4PX;
+  border: 1PX solid #2f80ed;
+}
+
+.wdi__bottle-cap {
+  position: absolute;
+  top: -3PX;
+  left: 1PX;
+  right: 1PX;
+  height: 3PX;
+  background: #2f80ed;
+  border-radius: 1PX;
+}
+
+.wdi__bottle-line {
+  position: absolute;
+  left: 2PX;
+  right: 2PX;
+  top: 50%;
+  height: 1PX;
+  background: #2f80ed;
+  opacity: 0.5;
+}
+
+.wdi__orange {
+  background: #fff;
+  border-radius: 50%;
+  opacity: 0.9;
+}

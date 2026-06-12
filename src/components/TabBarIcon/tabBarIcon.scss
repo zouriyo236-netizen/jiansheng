@@ -1,0 +1,144 @@
+.tab-icon {
+  width: 38PX;
+  height: 38PX;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.55;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+
+  &--active {
+    opacity: 1;
+  }
+}
+
+.tab-icon__shape {
+  position: relative;
+  width: 34PX;
+  height: 34PX;
+}
+
+.tab-icon--today {
+  width: 44PX;
+  height: 44PX;
+}
+
+.tab-icon__shape--today {
+  width: 40PX;
+  height: 40PX;
+}
+
+/* 今日 — 太阳 */
+.tab-icon__sun-core {
+  position: absolute;
+  top: 10PX;
+  left: 10PX;
+  width: 14PX;
+  height: 14PX;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #ffb6d8, #ff75b3);
+}
+
+.tab-icon__sun-ray {
+  position: absolute;
+  top: 15PX;
+  left: 15PX;
+  width: 2PX;
+  height: 6PX;
+  border-radius: 1PX;
+  background: #ff9ec4;
+  transform-origin: 50% -4PX;
+
+  &--0 { transform: rotate(0deg) translateY(-9PX); }
+  &--1 { transform: rotate(90deg) translateY(-9PX); }
+  &--2 { transform: rotate(180deg) translateY(-9PX); }
+  &--3 { transform: rotate(270deg) translateY(-9PX); }
+}
+
+.tab-icon__shape--today {
+  .tab-icon__sun-core {
+    top: 12PX;
+    left: 12PX;
+    width: 16PX;
+    height: 16PX;
+  }
+
+  .tab-icon__sun-ray {
+    top: 18PX;
+    left: 18PX;
+    height: 7PX;
+
+    &--0 { transform: rotate(0deg) translateY(-11PX); }
+    &--1 { transform: rotate(90deg) translateY(-11PX); }
+    &--2 { transform: rotate(180deg) translateY(-11PX); }
+    &--3 { transform: rotate(270deg) translateY(-11PX); }
+  }
+}
+
+/* 健身 — 哑铃 */
+.tab-icon__db {
+  position: absolute;
+  top: 8PX;
+  width: 9PX;
+  height: 16PX;
+  border-radius: 4PX;
+  background: linear-gradient(145deg, #ffb6d8, #ff75b3);
+
+  &--l { left: 3PX; }
+  &--r { right: 3PX; }
+}
+
+.tab-icon__db-bar {
+  position: absolute;
+  top: 14PX;
+  left: 10PX;
+  width: 14PX;
+  height: 5PX;
+  border-radius: 2PX;
+  background: #ff9ec4;
+}
+
+/* 日历 */
+.tab-icon__cal-body {
+  position: absolute;
+  top: 8PX;
+  left: 4PX;
+  width: 26PX;
+  height: 22PX;
+  border-radius: 5PX;
+  background: linear-gradient(145deg, #ffb6d8, #ff75b3);
+}
+
+.tab-icon__cal-head {
+  position: absolute;
+  top: 8PX;
+  left: 4PX;
+  width: 26PX;
+  height: 7PX;
+  border-radius: 5PX 5PX 0 0;
+  background: #ff9ec4;
+}
+
+.tab-icon__cal-hook {
+  position: absolute;
+  top: 4PX;
+  width: 3PX;
+  height: 6PX;
+  border-radius: 1PX;
+  background: #ff8cb8;
+
+  &--l { left: 10PX; }
+  &--r { right: 10PX; }
+}
+
+.tab-icon__cal-dot {
+  position: absolute;
+  width: 3PX;
+  height: 3PX;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+
+  &--1 { top: 19PX; left: 10PX; }
+  &--2 { top: 19PX; left: 16PX; }
+  &--3 { top: 19PX; left: 22PX; }
+}

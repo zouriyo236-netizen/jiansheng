@@ -1,0 +1,29 @@
+.page-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  background: #ffecf2;
+}
+
+.page-bg__img {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 100vh;
+}
+
+.page-bg--scroll {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 0;
+
+  .page-bg__img {
+    min-height: 0;
+  }
+}

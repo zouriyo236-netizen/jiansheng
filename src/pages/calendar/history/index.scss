@@ -1,0 +1,132 @@
+$cal-pink: #ff75b3;
+$cal-pink-soft: #ffecf2;
+$cal-text: #1a1c24;
+
+.pressable {
+  transition: transform 0.22s cubic-bezier(0.34, 1.4, 0.64, 1);
+}
+
+.pressable--active {
+  transform: scale(0.96) !important;
+}
+
+.cal-hist-page {
+  min-height: 100vh;
+  background: $cal-pink-soft;
+  display: flex;
+  flex-direction: column;
+
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--ui-safe-top, calc(env(safe-area-inset-top) + 24PX)) var(--ui-pad-x, 16PX) 12PX;
+    flex-shrink: 0;
+  }
+
+  &__back {
+    width: 40PX;
+    height: 40PX;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__title {
+    font-size: 18PX;
+    font-weight: 700;
+    color: $cal-text;
+  }
+
+  &__more {
+    width: 40PX;
+    height: 40PX;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__more-icon {
+    font-size: 22PX;
+    color: $cal-text;
+    font-weight: 700;
+    letter-spacing: 2PX;
+  }
+
+  &__scroll {
+    flex: 1;
+    min-height: 0;
+  }
+
+  &__inner {
+    padding: 8PX 16PX calc(env(safe-area-inset-bottom) + 32PX);
+  }
+}
+
+.cal-hist-card {
+  background: #fff;
+  border-radius: 24PX;
+  padding: 20PX;
+  margin-bottom: 16PX;
+  box-shadow: 0 8PX 24PX rgba(255, 117, 179, 0.06);
+
+  &__label {
+    display: block;
+    font-size: 15PX;
+    font-weight: 700;
+    color: $cal-text;
+    margin-bottom: 12PX;
+  }
+
+  &--list {
+    padding: 8PX 20PX;
+  }
+}
+
+.cal-hist-chart {
+  width: 100%;
+}
+
+.cal-hist-list {
+  &__row {
+    display: flex;
+    align-items: center;
+    padding: 14PX 0;
+    gap: 12PX;
+  }
+
+  &__divider {
+    height: 1PX;
+    background: rgba(0, 0, 0, 0.06);
+  }
+
+  &__time {
+    font-size: 14PX;
+    font-weight: 400;
+    color: rgba(28, 28, 30, 0.45);
+    width: 48PX;
+    flex-shrink: 0;
+  }
+
+  &__value {
+    flex: 1;
+    font-size: 15PX;
+    font-weight: 400;
+    color: $cal-text;
+  }
+
+  &__del {
+    width: 28PX;
+    height: 28PX;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  &__del-icon {
+    font-size: 14PX;
+    color: rgba(28, 28, 30, 0.25);
+    font-weight: 400;
+  }
+}

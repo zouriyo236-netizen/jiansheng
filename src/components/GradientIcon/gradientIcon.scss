@@ -1,0 +1,37 @@
+.grad-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.grad-icon__core,
+.grad-icon__dot,
+.grad-icon__bar,
+.grad-icon__bell {
+  background-color: #fff;
+  opacity: 0.95;
+}
+
+.grad-icon__core {
+  /* size set inline */
+}
+
+.grad-icon__dot {
+  border-radius: 50%;
+}
+
+.grad-icon__bar {
+  border-radius: 4PX;
+}
+
+.grad-icon__bell {
+  border-radius: 4PX 4PX 2PX 2PX;
+}
+
+.grad-icon__ring {
+  border-radius: 50%;
+  border: 2PX solid rgba(255, 255, 255, 0.95);
+  box-sizing: border-box;
+  background: transparent;
+}

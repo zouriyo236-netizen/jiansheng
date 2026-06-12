@@ -1,0 +1,247 @@
+.drink-clay {
+  border-radius: 24PX;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-sizing: border-box;
+
+  &--water {
+    background: linear-gradient(135deg, #56ccf2 0%, #2f80ed 100%);
+    box-shadow: 0 8PX 20PX rgba(47, 128, 237, 0.2);
+    border-radius: 24PX;
+  }
+
+  &--coffee {
+    background: linear-gradient(135deg, #ff8c00 0%, #ff4500 100%);
+    box-shadow: 0 8PX 20PX rgba(255, 69, 0, 0.2);
+    border-radius: 16PX;
+  }
+
+  &--tea {
+    background: linear-gradient(135deg, #00f5a0 0%, #00d9f6 100%);
+    box-shadow: 0 8PX 20PX rgba(0, 245, 160, 0.2);
+    border-radius: 20PX;
+  }
+
+  &--milk_tea {
+    background: linear-gradient(135deg, #ff75b3 0%, #ff0055 100%);
+    box-shadow: 0 8PX 20PX rgba(255, 117, 179, 0.2);
+    border-radius: 22PX;
+  }
+
+  &--milk {
+    background: linear-gradient(135deg, #ffffff 0%, #e8f4ff 100%);
+    box-shadow: 0 8PX 20PX rgba(160, 190, 220, 0.25);
+    border: 1PX solid rgba(255, 255, 255, 0.8);
+  }
+
+  &--latte {
+    background: linear-gradient(135deg, #d4a574 0%, #8b5a2b 100%);
+    box-shadow: 0 8PX 20PX rgba(139, 90, 43, 0.2);
+  }
+
+  &--sm {
+    border-radius: 18PX;
+
+    &.drink-clay--coffee {
+      border-radius: 12PX;
+    }
+
+    &.drink-clay--tea {
+      border-radius: 14PX;
+    }
+
+    &.drink-clay--milk_tea {
+      border-radius: 16PX;
+    }
+  }
+}
+
+.drink-clay__water-bottle {
+  width: 16PX;
+  height: 28PX;
+  border-radius: 4PX;
+  border: 3PX solid #ffffff;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.drink-clay__water-cap {
+  width: 8PX;
+  height: 6PX;
+  background-color: #ffffff;
+  position: absolute;
+  top: -6PX;
+  left: 1PX;
+  border-radius: 1PX;
+}
+
+.drink-clay__coffee-cup {
+  width: 24PX;
+  height: 20PX;
+  border-bottom-left-radius: 10PX;
+  border-bottom-right-radius: 10PX;
+  border: 3PX solid #ffffff;
+  position: relative;
+  margin-right: 4PX;
+  box-sizing: border-box;
+}
+
+.drink-clay__coffee-handle {
+  width: 6PX;
+  height: 10PX;
+  border: 3PX solid #ffffff;
+  border-radius: 4PX;
+  position: absolute;
+  right: -10PX;
+  top: 2PX;
+  box-sizing: border-box;
+}
+
+.drink-clay__tea-cup {
+  width: 22PX;
+  height: 22PX;
+  border-radius: 11PX;
+  border: 3PX solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.drink-clay__tea-leaf {
+  width: 8PX;
+  height: 8PX;
+  background-color: #ffffff;
+  transform: rotate(45deg);
+  border-radius: 1PX;
+}
+
+.drink-clay__milktea-cup {
+  width: 20PX;
+  height: 28PX;
+  border-bottom-left-radius: 6PX;
+  border-bottom-right-radius: 6PX;
+  border: 3PX solid #ffffff;
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  gap: 2PX;
+  padding: 14PX 2PX 0;
+  box-sizing: border-box;
+}
+
+.drink-clay__milktea-pearl {
+  width: 4PX;
+  height: 4PX;
+  border-radius: 2PX;
+  background-color: #ffffff;
+
+  &--r {
+    margin-left: 0;
+  }
+}
+
+.drink-clay__milktea-straw {
+  width: 4PX;
+  height: 16PX;
+  background-color: #ffffff;
+  position: absolute;
+  top: -8PX;
+  right: 2PX;
+  transform: rotate(15deg);
+  border-radius: 1PX;
+}
+
+.drink-clay__milk-glass {
+  width: 18PX;
+  height: 24PX;
+  border: 3PX solid #7eb8e8;
+  border-radius: 0 0 8PX 8PX;
+  position: relative;
+  box-sizing: border-box;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.drink-clay__milk-wave {
+  position: absolute;
+  left: 2PX;
+  right: 2PX;
+  bottom: 4PX;
+  height: 6PX;
+  background: #ffffff;
+  border-radius: 3PX;
+}
+
+.drink-clay__latte-cup {
+  width: 22PX;
+  height: 18PX;
+  border-bottom-left-radius: 8PX;
+  border-bottom-right-radius: 8PX;
+  border: 3PX solid #ffffff;
+  position: relative;
+  margin-right: 4PX;
+  box-sizing: border-box;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.drink-clay__latte-foam {
+  position: absolute;
+  top: -4PX;
+  left: 2PX;
+  right: 2PX;
+  height: 6PX;
+  background: #ffffff;
+  border-radius: 4PX;
+}
+
+.drink-clay--sm {
+  .drink-clay__water-bottle {
+    width: 12PX;
+    height: 22PX;
+    border-width: 2PX;
+  }
+
+  .drink-clay__water-cap {
+    width: 6PX;
+    height: 5PX;
+    top: -5PX;
+  }
+
+  .drink-clay__coffee-cup {
+    width: 18PX;
+    height: 16PX;
+    border-width: 2PX;
+  }
+
+  .drink-clay__coffee-handle {
+    width: 5PX;
+    height: 8PX;
+    border-width: 2PX;
+    right: -8PX;
+  }
+
+  .drink-clay__tea-cup {
+    width: 18PX;
+    height: 18PX;
+    border-width: 2PX;
+  }
+
+  .drink-clay__tea-leaf {
+    width: 6PX;
+    height: 6PX;
+  }
+
+  .drink-clay__milktea-cup {
+    width: 16PX;
+    height: 22PX;
+    border-width: 2PX;
+    padding-top: 11PX;
+  }
+
+  .drink-clay__milktea-straw {
+    height: 12PX;
+    top: -6PX;
+  }
+}

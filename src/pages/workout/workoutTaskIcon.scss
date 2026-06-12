@@ -1,0 +1,212 @@
+.wk-task-icon {
+  position: relative;
+  width: 52PX;
+  height: 52PX;
+  border-radius: 12PX;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+
+  &--swim {
+    background: linear-gradient(145deg, #dbeafe, #93c5fd);
+  }
+
+  &--run {
+    background: linear-gradient(145deg, #fce7f3, #f9a8d4);
+  }
+
+  &--walk {
+    background: linear-gradient(145deg, #dcfce7, #86efac);
+  }
+
+  &--cycle {
+    background: linear-gradient(145deg, #e0e7ff, #a5b4fc);
+  }
+
+  &--rope {
+    background: linear-gradient(145deg, #ffedd5, #fdba74);
+  }
+
+  &--fitness {
+    background: linear-gradient(145deg, #f3e8ff, #d8b4fe);
+  }
+}
+
+/* 游泳 */
+.wk-task-icon__wave {
+  position: absolute;
+  left: 6PX;
+  right: 6PX;
+  height: 3PX;
+  border-radius: 2PX;
+  background: rgba(59, 130, 246, 0.35);
+
+  &--1 { bottom: 14PX; }
+  &--2 { bottom: 10PX; opacity: 0.6; }
+}
+
+.wk-task-icon__swimmer {
+  position: absolute;
+  top: 16PX;
+  left: 18PX;
+  width: 16PX;
+  height: 6PX;
+  border-radius: 3PX;
+  background: #3b82f6;
+  transform: rotate(-12deg);
+}
+
+/* 跑步 */
+.wk-task-icon__runner-head {
+  position: absolute;
+  top: 12PX;
+  left: 22PX;
+  width: 8PX;
+  height: 8PX;
+  border-radius: 50%;
+  background: #ec4899;
+}
+
+.wk-task-icon__runner-body {
+  position: absolute;
+  top: 20PX;
+  left: 24PX;
+  width: 14PX;
+  height: 3PX;
+  border-radius: 2PX;
+  background: #ec4899;
+  transform: rotate(25deg);
+}
+
+.wk-task-icon__runner-leg {
+  position: absolute;
+  width: 12PX;
+  height: 3PX;
+  border-radius: 2PX;
+  background: #db2777;
+
+  &--f {
+    top: 28PX;
+    left: 20PX;
+    transform: rotate(35deg);
+  }
+
+  &--b {
+    top: 30PX;
+    left: 26PX;
+    transform: rotate(-20deg);
+  }
+}
+
+/* 走路 */
+.wk-task-icon__walker-head {
+  position: absolute;
+  top: 13PX;
+  left: 22PX;
+  width: 7PX;
+  height: 7PX;
+  border-radius: 50%;
+  background: #22c55e;
+}
+
+.wk-task-icon__walker-body {
+  position: absolute;
+  top: 20PX;
+  left: 24PX;
+  width: 3PX;
+  height: 14PX;
+  border-radius: 2PX;
+  background: #16a34a;
+}
+
+.wk-task-icon__walker-leg {
+  position: absolute;
+  width: 10PX;
+  height: 3PX;
+  border-radius: 2PX;
+  background: #15803d;
+
+  &--l {
+    top: 30PX;
+    left: 18PX;
+    transform: rotate(10deg);
+  }
+
+  &--r {
+    top: 32PX;
+    left: 24PX;
+    transform: rotate(-8deg);
+  }
+}
+
+/* 骑行 */
+.wk-task-icon__wheel {
+  position: absolute;
+  bottom: 10PX;
+  width: 14PX;
+  height: 14PX;
+  border-radius: 50%;
+  border: 2PX solid #6366f1;
+
+  &--f { left: 10PX; }
+  &--b { right: 10PX; }
+}
+
+.wk-task-icon__bike-frame {
+  position: absolute;
+  top: 18PX;
+  left: 16PX;
+  width: 20PX;
+  height: 14PX;
+  border: 2PX solid #6366f1;
+  border-bottom: none;
+  border-radius: 8PX 8PX 0 0;
+}
+
+/* 跳绳 */
+.wk-task-icon__rope-arc {
+  position: absolute;
+  top: 10PX;
+  left: 12PX;
+  width: 28PX;
+  height: 20PX;
+  border: 2PX solid #f97316;
+  border-bottom: none;
+  border-radius: 14PX 14PX 0 0;
+}
+
+.wk-task-icon__rope-handle {
+  position: absolute;
+  bottom: 12PX;
+  width: 4PX;
+  height: 10PX;
+  border-radius: 2PX;
+  background: #ea580c;
+
+  &--l { left: 12PX; }
+  &--r { right: 12PX; }
+}
+
+/* 哑铃 */
+.wk-task-icon__dumb {
+  position: absolute;
+  top: 18PX;
+  width: 8PX;
+  height: 16PX;
+  border-radius: 3PX;
+  background: #9333ea;
+
+  &--l { left: 10PX; }
+  &--r { right: 10PX; }
+}
+
+.wk-task-icon__dumb-bar {
+  position: absolute;
+  top: 24PX;
+  left: 16PX;
+  width: 20PX;
+  height: 4PX;
+  border-radius: 2PX;
+  background: #a855f7;
+}

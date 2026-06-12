@@ -1,0 +1,248 @@
+$wk-pink: #ff75b3;
+$wk-pink-soft: #ffecf2;
+$wk-text: #1a1c24;
+$wk-side-inactive: #666666;
+$wk-muted: rgba(26, 28, 36, 0.45);
+$wk-section-gap: 16PX;
+$wk-card-gap: 6PX;
+
+.wk-library {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  height: 100vh;
+  background: #ffffff;
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+}
+
+.wk-library__header-safe {
+  flex-shrink: 0;
+  background: #ffffff;
+  padding-top: env(safe-area-inset-top);
+}
+
+.wk-library__nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12PX 16PX;
+  flex-shrink: 0;
+  background: #ffffff;
+}
+
+.wk-library__back {
+  width: 44PX;
+  height: 44PX;
+  border-radius: 50%;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2PX 8PX rgba(0, 0, 0, 0.06);
+}
+
+.wk-library__back-icon {
+  font-size: 30PX;
+  font-weight: 300;
+  color: $wk-text;
+  line-height: 1;
+}
+
+.wk-library__nav-title {
+  font-size: 17PX;
+  font-weight: 900;
+  color: $wk-text;
+}
+
+.wk-library__nav-spacer {
+  width: 44PX;
+}
+
+.wk-library__split {
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.wk-library__sidebar {
+  width: 108PX;
+  flex-shrink: 0;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  box-shadow: 2PX 0 12PX rgba(0, 0, 0, 0.04);
+}
+
+.wk-library__sidebar-scroll {
+  flex: 1;
+  height: 100%;
+}
+
+.wk-side-item {
+  position: relative;
+  padding: 16PX 10PX 16PX 14PX;
+  display: flex;
+  align-items: center;
+  background: #fff;
+
+  &--active {
+    background: $wk-pink-soft;
+  }
+
+  &:last-child {
+    margin-top: 6PX;
+    border-top: 1PX solid rgba(0, 0, 0, 0.06);
+  }
+}
+
+.wk-side-item__bar {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 3PX;
+  height: 20PX;
+  border-radius: 0 2PX 2PX 0;
+  background: $wk-pink;
+}
+
+.wk-side-item__text {
+  font-size: 13PX;
+  font-weight: 700;
+  color: $wk-side-inactive;
+  line-height: 1.35;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex-shrink: 0;
+
+  &--active {
+    color: $wk-pink;
+    font-weight: 800;
+  }
+}
+
+.wk-library__main {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  position: relative;
+  background: transparent;
+}
+
+.wk-library__main-scroll {
+  height: 100%;
+}
+
+.wk-library__content {
+  display: flex;
+  flex-direction: column;
+  gap: $wk-section-gap;
+  padding: 12PX 12PX calc(24PX + env(safe-area-inset-bottom));
+  box-sizing: border-box;
+}
+
+.wk-library-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8PX;
+}
+
+.wk-library-section__title {
+  display: block;
+  font-size: 15PX;
+  font-weight: 900;
+  color: $wk-text;
+  line-height: 1.3;
+  padding: 4PX 2PX 0;
+}
+
+.wk-library-section__stack {
+  display: flex;
+  flex-direction: column;
+  gap: $wk-card-gap;
+}
+
+.wk-library__custom-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+
+.wk-custom-entry-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 12PX;
+  border-radius: 16PX;
+  background: #ffffff;
+  box-shadow: 0 2PX 10PX rgba(0, 0, 0, 0.04);
+}
+
+.wk-custom-entry-card__icon {
+  margin-right: 12PX;
+  flex-shrink: 0;
+}
+
+.wk-custom-entry-card__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.wk-custom-entry-card__title {
+  display: block;
+  font-size: 16PX;
+  font-weight: 800;
+  color: $wk-text;
+  margin-bottom: 4PX;
+}
+
+.wk-custom-entry-card__sub {
+  font-size: 13PX;
+  color: $wk-muted;
+  font-weight: 600;
+}
+
+.wk-custom-entry-card__plus {
+  width: 28PX;
+  height: 28PX;
+  border-radius: 50%;
+  background: $wk-pink;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.wk-custom-entry-card__plus-icon {
+  font-size: 18PX;
+  color: #fff;
+  line-height: 1;
+}
+
+.wk-library-custom-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8PX;
+
+  &__card {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
+.pressable {
+  transition: transform 0.22s cubic-bezier(0.34, 1.4, 0.64, 1);
+}
+
+.pressable--active {
+  transform: scale(0.98) !important;
+}

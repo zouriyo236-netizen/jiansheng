@@ -1,0 +1,25 @@
+@import './styles/uiProtocol.scss';
+
+/* 元气运动薄 — 全局设计令牌 */
+page {
+  --brand-green: #34c759;
+  --brand-green-soft: rgba(52, 199, 89, 0.12);
+  --brand-green-muted: rgba(52, 199, 89, 0.08);
+  --text-primary: #1c1c1e;
+  --text-secondary: rgba(28, 28, 30, 0.55);
+  --text-tertiary: rgba(28, 28, 30, 0.35);
+  --bg-page: #ffecf2;
+  --bg-card: #ffffff;
+  --radius-card: 50rpx;
+  --radius-button: 100rpx;
+  --shadow-soft: 0 12rpx 48rpx rgba(0, 0, 0, 0.03);
+  --font-size-hero: 72rpx;
+  --font-size-body: 30rpx;
+  /* 32rpx ≈ 16PX @375pt，与首页每日行动 domino-grid-gap 一致 */
+  --spacing-page-x: 32rpx;
+
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue',
+    sans-serif;
+}
